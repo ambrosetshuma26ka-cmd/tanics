@@ -1,0 +1,14 @@
+/* Ensure sidebar has a dark background on all pages */
+.offcanvas {
+    background-color: #343a40 !important;
+    color: white;
+}
+
+/* Ensure sidebar links are always visible */
+.offcanvas .nav-link {
+    color: white !important;
+}
+
+.offcanvas .nav-link:hover {
+    background: #495057 !important;
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tanics is under construction. Check back soon for something amazing!">
+    <meta name="keywords" content="Tanics, under construction, coming soon, website">
+    <meta name="author" content="Tanics">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Tanics is Under Construction">
+    <meta property="og:description" content="Tanics is under construction. Check back soon for something amazing!">
+    <meta property="og:image" content="https://tanics.co.za/logo.png"> <!-- Replace with actual logo URL -->
+    <meta property="og:url" content="https://tanics.co.za"> <!-- Replace with actual website URL -->
+    <meta property="og:type" content="website">
+
+    <title>Tanics is Under Construction</title>
+
+    <!-- Font Awesome for the logo -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffffff, #007BFF);
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            color: red;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+        }
+
+        .crane {
+            position: relative;
+            width: 200px;
+            height: 150px;
+            margin: 0 auto;
+        }
+
+        .crane .hook {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 20px;
+            height: 70px;
+            background: #FFD700;
+            transform: translateX(-50%);
+            animation: swing 3s ease-in-out infinite;
+        }
+
+        @keyframes swing {
+            0%, 100% {
+                transform: translateX(-50%) rotate(0deg);
+            }
+            50% {
+                transform: translateX(-50%) rotate(15deg);
+            }
+        }
+
+        .gear {
+            position: absolute;
+            top: -50px;
+            left: 50%;
+            width: 50px;
+            height: 50px;
+            background: #FFFFFF;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            animation: spin 5s linear infinite;
+        }
+
+        @keyframes spin {
+            from {
+                transform: translateX(-50%) rotate(0deg);
+            }
+            to {
+                transform: translateX(-50%) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <i class="fas fa-t"></i>
+        </div>
+        <div class="crane">
+            <div class="gear"></div>
+            <div class="hook"></div>
+        </div>
+        <h1>Tanics is Under Construction</h1>
+        <p>We're building something amazing. Please check back soon!</p>
+    </div>
+
+    <script>
+        const hook = document.querySelector('.hook');
+
+        let position = 0;
+        let direction = 1;
+
+        function animateHook() {
+            position += direction;
+
+            if (position > 20 || position < 0) {
+                direction *= -1;
+            }
+
+            hook.style.top = position + 'px';
+            requestAnimationFrame(animateHook);
+        }
+
+        animateHook();
+    </script>
+</body>
+</html>

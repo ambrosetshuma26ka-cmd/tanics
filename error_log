@@ -1,0 +1,35 @@
+[03-Feb-2025 14:42:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/tanicsco/public_html/includes/db_connection.php:8
+Stack trace:
+#0 /home/tanicsco/public_html/includes/db_connection.php(8): mysqli->__construct()
+#1 /home/tanicsco/public_html/index.php(3): include('/home/tanicsco/...')
+#2 {main}
+  thrown in /home/tanicsco/public_html/includes/db_connection.php on line 8
+[03-Feb-2025 14:42:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/tanicsco/public_html/includes/db_connection.php:8
+Stack trace:
+#0 /home/tanicsco/public_html/includes/db_connection.php(8): mysqli->__construct()
+#1 /home/tanicsco/public_html/index.php(3): include('/home/tanicsco/...')
+#2 {main}
+  thrown in /home/tanicsco/public_html/includes/db_connection.php on line 8
+[03-Feb-2025 14:42:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/tanicsco/public_html/includes/db_connection.php:8
+Stack trace:
+#0 /home/tanicsco/public_html/includes/db_connection.php(8): mysqli->__construct()
+#1 /home/tanicsco/public_html/index.php(3): include('/home/tanicsco/...')
+#2 {main}
+  thrown in /home/tanicsco/public_html/includes/db_connection.php on line 8
+[03-Feb-2025 14:45:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/tanicsco/public_html/includes/db_connection.php:8
+Stack trace:
+#0 /home/tanicsco/public_html/includes/db_connection.php(8): mysqli->__construct()
+#1 /home/tanicsco/public_html/index.php(3): include('/home/tanicsco/...')
+#2 {main}
+  thrown in /home/tanicsco/public_html/includes/db_connection.php on line 8
+[04-Feb-2025 15:29:07 UTC] Email failed: SMTP Error: Could not connect to SMTP host. Connection failed. stream_socket_enable_crypto(): Peer certificate CN=`s21.registerdomain.net.za' did not match expected CN=`smtp.gmail.com'SMTP server error: QUIT command failed Detail: I½%ÒkuTÓc%L3ÇÝ¹±k221 s21.registerdomain.net.za closing connection
+
+[07-Feb-2025 09:22:06 UTC] Email failed: SMTP Error: Could not connect to SMTP host.
+[07-Feb-2025 09:26:07 UTC] Email failed: SMTP Error: Could not connect to SMTP host.
+[07-Feb-2025 09:28:07 UTC] Email failed: SMTP Error: Could not connect to SMTP host.
+[03-Jun-2025 15:17:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/tanicsco/public_html/includes/db_connection.php:8
+Stack trace:
+#0 /home/tanicsco/public_html/includes/db_connection.php(8): mysqli->__construct()
+#1 /home/tanicsco/public_html/index.php(3): include('/home/tanicsco/...')
+#2 {main}
+  thrown in /home/tanicsco/public_html/includes/db_connection.php on line 8
